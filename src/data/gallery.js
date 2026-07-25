@@ -33,7 +33,7 @@ export const galleryItems = [
     id: "g5",
     title: "Sprouted Superfood Crunch Bowl",
     category: "Recipes",
-    image: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=1200",
+    image: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=1200",
     caption: "Slow-roasted germinated seeds tossed with Himalayan pink salt and Mediterranean herbs."
   },
   {

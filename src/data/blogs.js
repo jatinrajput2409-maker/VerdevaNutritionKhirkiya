@@ -164,7 +164,7 @@ export const blogs = [
     author: "Sujata Deshmukh (Food Historian)",
     date: "May 18, 2026",
     readTime: "5 min read",
-    image: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=800",
     excerpt: "Ancient Ayurvedic texts praised 'Ankurit Dhanya' (sprouted grains) as Ojas-building superfoods. Here is how Verdeva brings this wisdom to modern packaging.",
     content: `
       Ayurveda classified sprouted legumes as Sattvic foods that increase vitality, mental clarity, and digestive fire (Agni). Verdeva combines traditional cold-soaking techniques with modern low-temperature air dehydrators.
@@ -209,7 +209,7 @@ export const blogs = [
     author: "Kavita Krishnamurthy (Dietitian)",
     date: "April 24, 2026",
     readTime: "5 min read",
-    image: "https://images.unsplash.com/photo-1546433178-6260b3488553?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&q=80&w=800",
     excerpt: "How sprouted fibers curb ghrelin (hunger hormone) signals and keep your metabolic engine burning calories all afternoon.",
     content: `
       Satiety is the secret to sustainable weight loss. High-fiber sprouted mixes expand gently in the stomach, releasing satiety hormones like PYY and GLP-1 that naturally eliminate sugar cravings.
@@ -239,7 +239,7 @@ export const blogs = [
     author: "Chef Pooja Singhania",
     date: "April 10, 2026",
     readTime: "4 min read",
-    image: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=800",
     excerpt: "From boosting Chapati dough to thickening savory dal and soups, here are 10 subtle ways to add plant protein into everyday family meals.",
     content: `
       You don't need to change your family's favorite dishes to boost their daily protein intake. Adding 2 tablespoons of Verdeva sprouted powder to rotis, chilla batter, or vegetable soups effortlessly adds 15g of extra protein.

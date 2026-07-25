@@ -16,7 +16,7 @@ export const products = [
     weight: "1 kg",
     flavor: "Natural Chocolate",
     image: "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&q=80&w=800",
-    hoverImage: "https://images.unsplash.com/photo-1546433178-6260b3488553?auto=format&fit=crop&q=80&w=800",
+    hoverImage: "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&q=80&w=800",
     description: "Cold-activated 7-sprout organic protein powder designed for maximal bioavailability, muscle recovery, and easy digestion.",
     benefits: [
       "26g pure plant protein per serving",
@@ -200,7 +200,7 @@ export const products = [
     servingSize: "30g",
     weight: "350 g",
     flavor: "Himalayan Pink Salt & Herbs",
-    image: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=800",
     hoverImage: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=800",
     description: "Lightly slow-roasted germinated sprouts combined with chia, pumpkin, and flax seeds for healthy guilt-free munching.",
     benefits: [
@@ -348,7 +348,7 @@ export const products = [
     servingSize: "30g",
     weight: "500 g",
     flavor: "Dark Cocoa Mint",
-    image: "https://images.unsplash.com/photo-1546433178-6260b3488553?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&q=80&w=800",
     hoverImage: "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&q=80&w=800",
     description: "High-iron moth bean sprouted powder designed for runners, cyclists, and fitness enthusiasts needing long sustained endurance.",
     benefits: [
@@ -386,7 +386,7 @@ export const products = [
     weight: "500 g",
     flavor: "Rich Peanut Butter",
     image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&q=80&w=800",
-    hoverImage: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=800",
+    hoverImage: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=800",
     description: "Authentic Indian superfood combo uniting germinated finger millet with defatted roasted peanut protein for robust physical strength.",
     benefits: [
       "Highest plant calcium density for joints & bones",
@@ -534,7 +534,7 @@ export const products = [
     weight: "500 g",
     flavor: "Honey Cinnamon Toast",
     image: "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&q=80&w=800",
-    hoverImage: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=800",
+    hoverImage: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=800",
     description: "Sprouted ancient barley rich in Beta-Glucan fiber proven to maintain healthy blood pressure and LDL cholesterol levels.",
     benefits: [
       "High Beta-Glucan soluble fiber content",
@@ -571,7 +571,7 @@ export const products = [
     weight: "250 g",
     flavor: "Smokey Paprika Roast",
     image: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=800",
-    hoverImage: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=800",
+    hoverImage: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=800",
     description: "Sprouted pumpkin and brown flax seeds dusted with Spanish paprika and sea salt for prostate, heart, and skin health.",
     benefits: [
       "Natural zinc for immunity & testosterone balance",

@@ -8,7 +8,7 @@ const instaPosts = [
   { id: 2, image: "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&q=80&w=600", likes: "2.8k", comments: "142" },
   { id: 3, image: "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&q=80&w=600", likes: "3.1k", comments: "210" },
   { id: 4, image: "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&q=80&w=600", likes: "1.9k", comments: "85" },
-  { id: 5, image: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=600", likes: "4.5k", comments: "320" },
+  { id: 5, image: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=600", likes: "4.5k", comments: "320" },
   { id: 6, image: "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&q=80&w=600", likes: "2.2k", comments: "118" },
   { id: 7, image: "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&q=80&w=600", likes: "1.7k", comments: "76" },
   { id: 8, image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&q=80&w=600", likes: "3.6k", comments: "195" },

@@ -416,12 +416,12 @@ const Home = () => {
 
           <div className="row g-4 justify-content-center">
             {[
-              { name: "Green Moong", protein: "24% Protein", img: "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&q=80&w=300" },
-              { name: "Moth Beans", protein: "23% Protein", img: "https://images.unsplash.com/photo-1546433178-6260b3488553?auto=format&fit=crop&q=80&w=300" },
-              { name: "Kala Chana", protein: "25% Protein", img: "https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?auto=format&fit=crop&q=80&w=300" },
-              { name: "Organic Soy", protein: "40% Protein", img: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&q=80&w=300" },
-              { name: "Red Masoor", protein: "26% Protein", img: "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&q=80&w=300" },
-              { name: "Roasted Peanuts", protein: "26% Protein", img: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=300" }
+              { name: "Green Moong", protein: "24% Protein", img: "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&q=80&w=400" },
+              { name: "Moth Beans", protein: "23% Protein", img: "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&q=80&w=400" },
+              { name: "Kala Chana", protein: "25% Protein", img: "https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?auto=format&fit=crop&q=80&w=400" },
+              { name: "Organic Soy", protein: "40% Protein", img: "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=400" },
+              { name: "Red Masoor", protein: "26% Protein", img: "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&q=80&w=400" },
+              { name: "Roasted Peanuts", protein: "26% Protein", img: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=400" }
             ].map((ing, idx) => (
               <div key={idx} className="col-6 col-sm-4 col-md-2" data-aos="flip-up" data-aos-delay={idx * 100}>
                 <div className="ingredient-card">

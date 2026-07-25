@@ -225,7 +225,7 @@ export const recipes = [
     proteinPerServing: "8g per roti",
     calories: "110 kcal",
     difficulty: "Medium",
-    image: "https://images.unsplash.com/photo-1509358211525-4421b3265452?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1567892998869-fcd11131855f?auto=format&fit=crop&q=80&w=800",
     description: "Soft Indian chapatis enriched with sprouted green moong and pea protein isolate for everyday family health.",
     ingredients: [
       "2 cups whole wheat flour (atta)",
@@ -248,7 +248,7 @@ export const recipes = [
     proteinPerServing: "20g",
     calories: "380 kcal",
     difficulty: "Medium",
-    image: "https://images.unsplash.com/photo-1546433178-6260b3488553?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?auto=format&fit=crop&q=80&w=800",
     description: "Whole wheat pasta tossed in vibrant green basil pesto fortified with sprouted pumpkin seeds and sprouted pea protein.",
     ingredients: [
       "250g whole wheat pasta",
