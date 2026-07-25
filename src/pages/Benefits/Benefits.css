@@ -1,0 +1,23 @@
+.benefits-hero-section {
+  padding-top: 130px;
+  padding-bottom: 60px;
+  background: linear-gradient(135deg, #F9FFF6 0%, #E8F5E9 50%, #C8E6C9 100%);
+  color: var(--verdeva-dark);
+  text-align: center;
+}
+
+.benefit-detail-card {
+  background: #ffffff;
+  border-radius: var(--verdeva-radius-md);
+  padding: 40px 30px;
+  box-shadow: var(--verdeva-shadow-sm);
+  border: 1px solid rgba(76, 175, 80, 0.2);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.benefit-detail-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--verdeva-shadow-lg);
+  border-color: var(--verdeva-primary);
+}

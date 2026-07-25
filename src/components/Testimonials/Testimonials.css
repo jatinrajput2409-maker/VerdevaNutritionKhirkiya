@@ -1,0 +1,83 @@
+.testimonial-card {
+  background: #ffffff;
+  border-radius: var(--verdeva-radius-md);
+  padding: 30px;
+  border: 1px solid rgba(76, 175, 80, 0.2);
+  box-shadow: var(--verdeva-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+  border-color: var(--verdeva-secondary);
+  box-shadow: var(--verdeva-shadow-lg);
+  transform: translateY(-5px);
+}
+
+.testimonial-quote-icon {
+  font-size: 2.5rem;
+  color: rgba(76, 175, 80, 0.2);
+  position: absolute;
+  top: 20px;
+  right: 25px;
+}
+
+.testimonial-stars {
+  color: #F59E0B;
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 4px;
+}
+
+.testimonial-text {
+  font-size: 0.98rem;
+  color: #4A5568;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  flex-grow: 1;
+  font-style: italic;
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-top: 1px solid #edf2f7;
+  padding-top: 16px;
+}
+
+.testimonial-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--verdeva-secondary);
+}
+
+.testimonial-name {
+  font-family: var(--verdeva-font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--verdeva-dark);
+  margin-bottom: 2px;
+}
+
+.testimonial-role {
+  font-size: 0.82rem;
+  color: #718096;
+}
+
+.testimonial-product-tag {
+  font-size: 0.75rem;
+  background: rgba(139, 195, 74, 0.15);
+  color: var(--verdeva-dark);
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 50px;
+  display: inline-block;
+  margin-top: 4px;
+}

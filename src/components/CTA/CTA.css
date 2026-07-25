@@ -1,0 +1,21 @@
+.cta-banner-wrapper {
+  background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 50%, #4CAF50 100%);
+  padding: 70px 0;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-banner-title {
+  font-family: var(--verdeva-font-heading);
+  font-weight: 800;
+  font-size: 2.5rem;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .cta-banner-title {
+    font-size: 1.8rem;
+  }
+}

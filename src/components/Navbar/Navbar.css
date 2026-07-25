@@ -1,0 +1,93 @@
+.verdeva-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1050;
+  padding: 16px 0;
+  transition: all 0.4s ease;
+  background: transparent;
+}
+
+.verdeva-navbar.scrolled {
+  padding: 10px 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(27, 94, 32, 0.1);
+  border-bottom: 1px solid rgba(76, 175, 80, 0.2);
+}
+
+.navbar-brand-logo {
+  font-family: var(--verdeva-font-heading);
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--verdeva-dark);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  letter-spacing: -0.5px;
+}
+
+.navbar-brand-logo span {
+  color: var(--verdeva-secondary);
+}
+
+.brand-leaf-icon {
+  font-size: 1.8rem;
+  color: var(--verdeva-secondary);
+  animation: float 4s ease-in-out infinite;
+}
+
+.nav-link-item {
+  position: relative;
+  font-family: var(--verdeva-font-heading);
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #2D3748 !important;
+  padding: 8px 14px !important;
+  transition: all 0.3s ease;
+}
+
+.nav-link-item:hover,
+.nav-link-item.active {
+  color: var(--verdeva-primary) !important;
+  font-weight: 600;
+}
+
+.nav-link-item::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 14px;
+  right: 14px;
+  height: 3px;
+  background: var(--verdeva-gradient-accent);
+  border-radius: 4px;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.nav-link-item:hover::after,
+.nav-link-item.active::after {
+  transform: scaleX(1);
+}
+
+.navbar-action-btn {
+  font-size: 0.9rem;
+  padding: 8px 22px;
+}
+
+.mobile-toggler {
+  border: none;
+  background: transparent;
+  font-size: 1.8rem;
+  color: var(--verdeva-dark);
+  cursor: pointer;
+}
+
+@media (max-width: 991.98px) {
+  .nav-link-item::after {
+    display: none;
+  }
+}

@@ -1,0 +1,46 @@
+/* Blog Page Styles */
+.blog-hero-banner {
+  padding-top: 130px;
+  padding-bottom: 50px;
+  background: linear-gradient(135deg, #F9FFF6 0%, #E8F5E9 100%);
+  text-align: center;
+}
+
+.blog-card {
+  background: #ffffff;
+  border-radius: var(--verdeva-radius-md);
+  overflow: hidden;
+  box-shadow: var(--verdeva-shadow-sm);
+  border: 1px solid rgba(76, 175, 80, 0.2);
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--verdeva-shadow-lg);
+  border-color: var(--verdeva-secondary);
+}
+
+.blog-img-box {
+  width: 100%;
+  padding-top: 60%;
+  position: relative;
+  overflow: hidden;
+}
+
+.blog-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.blog-card:hover .blog-img {
+  transform: scale(1.08);
+}

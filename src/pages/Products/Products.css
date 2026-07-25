@@ -1,0 +1,53 @@
+/* Products Page Styles */
+.products-hero-banner {
+  padding-top: 130px;
+  padding-bottom: 50px;
+  background: linear-gradient(135deg, #F9FFF6 0%, #E8F5E9 100%);
+  text-align: center;
+}
+
+.product-filter-bar {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: var(--verdeva-radius-md);
+  box-shadow: var(--verdeva-shadow-sm);
+  border: 1px solid rgba(76, 175, 80, 0.2);
+  margin-bottom: 40px;
+}
+
+.category-tab-btn {
+  background: transparent;
+  border: 1px solid rgba(76, 175, 80, 0.3);
+  color: var(--verdeva-dark);
+  font-family: var(--verdeva-font-heading);
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.category-tab-btn:hover,
+.category-tab-btn.active {
+  background: var(--verdeva-primary);
+  color: #ffffff;
+  border-color: var(--verdeva-primary);
+}
+
+.search-input-box {
+  border: 1px solid rgba(76, 175, 80, 0.3);
+  border-radius: 50px;
+  padding: 10px 20px 10px 45px;
+  width: 100%;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.search-icon-pos {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--verdeva-secondary);
+  font-size: 1.2rem;
+}

@@ -1,0 +1,33 @@
+.section-title-wrapper {
+  margin-bottom: 50px;
+}
+
+.section-title-wrapper.center {
+  text-align: center;
+}
+
+.section-title-heading {
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--verdeva-dark);
+  margin-top: 12px;
+  margin-bottom: 16px;
+}
+
+.section-title-subtitle {
+  font-size: 1.05rem;
+  color: #4A5568;
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .section-title-heading {
+    font-size: 1.8rem;
+  }
+  .section-title-subtitle {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,24 @@
+/* Contact Page Styles */
+.contact-hero-banner {
+  padding-top: 130px;
+  padding-bottom: 50px;
+  background: linear-gradient(135deg, #F9FFF6 0%, #E8F5E9 100%);
+  text-align: center;
+}
+
+.contact-card {
+  background: #ffffff;
+  border-radius: var(--verdeva-radius-md);
+  padding: 30px;
+  box-shadow: var(--verdeva-shadow-sm);
+  border: 1px solid rgba(76, 175, 80, 0.2);
+  height: 100%;
+}
+
+.contact-map-iframe {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: var(--verdeva-radius-md);
+  box-shadow: var(--verdeva-shadow-sm);
+}

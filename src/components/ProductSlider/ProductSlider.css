@@ -1,0 +1,35 @@
+.product-slider-wrapper {
+  position: relative;
+  padding: 10px 0;
+}
+
+.product-slider-wrapper .swiper-button-next,
+.product-slider-wrapper .swiper-button-prev {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--verdeva-dark);
+  box-shadow: var(--verdeva-shadow-md);
+  border: 1px solid rgba(76, 175, 80, 0.3);
+  transition: all 0.3s ease;
+}
+
+.product-slider-wrapper .swiper-button-next::after,
+.product-slider-wrapper .swiper-button-prev::after {
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.product-slider-wrapper .swiper-button-next:hover,
+.product-slider-wrapper .swiper-button-prev:hover {
+  background: var(--verdeva-primary);
+  color: #ffffff;
+  border-color: var(--verdeva-primary);
+}
+
+.product-slider-wrapper .swiper-pagination-bullet-active {
+  background: var(--verdeva-primary);
+  width: 24px;
+  border-radius: 10px;
+}

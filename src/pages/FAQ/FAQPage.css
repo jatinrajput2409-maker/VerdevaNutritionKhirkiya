@@ -1,0 +1,7 @@
+/* FAQ Page Styles */
+.faq-hero-banner {
+  padding-top: 130px;
+  padding-bottom: 50px;
+  background: linear-gradient(135deg, #F9FFF6 0%, #E8F5E9 100%);
+  text-align: center;
+}

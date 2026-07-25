@@ -1,0 +1,217 @@
+/* Verdeva Private Limited - Global Design System */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+@import 'aos/dist/aos.css';
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+
+:root {
+  --verdeva-primary: #2E7D32;
+  --verdeva-secondary: #4CAF50;
+  --verdeva-accent: #8BC34A;
+  --verdeva-bg-light: #F9FFF6;
+  --verdeva-dark: #1B5E20;
+  --verdeva-dark-rgb: 27, 94, 32;
+  --verdeva-primary-rgb: 46, 125, 50;
+  --verdeva-gradient: linear-gradient(135deg, #1B5E20 0%, #43A047 50%, #81C784 100%);
+  --verdeva-gradient-accent: linear-gradient(135deg, #2E7D32 0%, #8BC34A 100%);
+  --verdeva-gradient-gold: linear-gradient(135deg, #FFB300 0%, #F57F17 100%);
+  --verdeva-shadow-sm: 0 4px 15px rgba(27, 94, 32, 0.08);
+  --verdeva-shadow-md: 0 8px 30px rgba(27, 94, 32, 0.12);
+  --verdeva-shadow-lg: 0 15px 45px rgba(27, 94, 32, 0.18);
+  --verdeva-glass-bg: rgba(255, 255, 255, 0.85);
+  --verdeva-glass-border: rgba(76, 175, 80, 0.2);
+  --verdeva-radius-sm: 12px;
+  --verdeva-radius-md: 20px;
+  --verdeva-radius-lg: 30px;
+  --verdeva-font-heading: 'Poppins', sans-serif;
+  --verdeva-font-body: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--verdeva-font-body);
+  background-color: var(--verdeva-bg-light);
+  color: #2D3748;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--verdeva-font-heading);
+  font-weight: 700;
+  color: var(--verdeva-dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+/* Glassmorphism utility */
+.glass-card {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--verdeva-glass-border);
+  box-shadow: var(--verdeva-shadow-sm);
+  border-radius: var(--verdeva-radius-md);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--verdeva-shadow-lg);
+  border-color: rgba(76, 175, 80, 0.4);
+}
+
+/* Dark Glassmorphism */
+.glass-dark {
+  background: rgba(27, 94, 32, 0.88);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(139, 195, 74, 0.25);
+  color: #ffffff;
+  border-radius: var(--verdeva-radius-md);
+}
+
+/* Buttons */
+.btn-verdeva-primary {
+  background: var(--verdeva-gradient-accent);
+  color: #ffffff !important;
+  font-family: var(--verdeva-font-heading);
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  box-shadow: 0 6px 20px rgba(46, 125, 50, 0.3);
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.btn-verdeva-primary:hover {
+  background: linear-gradient(135deg, #1B5E20 0%, #4CAF50 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(46, 125, 50, 0.45);
+  color: #ffffff !important;
+}
+
+.btn-verdeva-outline {
+  background: transparent;
+  color: var(--verdeva-primary) !important;
+  font-family: var(--verdeva-font-heading);
+  font-weight: 600;
+  border: 2px solid var(--verdeva-primary);
+  border-radius: 50px;
+  padding: 10px 28px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.btn-verdeva-outline:hover {
+  background: var(--verdeva-primary);
+  color: #ffffff !important;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(46, 125, 50, 0.3);
+}
+
+/* Section Padding */
+.section-padding {
+  padding: 80px 0;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 50px 0;
+  }
+}
+
+/* Gradient Text */
+.text-gradient {
+  background: var(--verdeva-gradient-accent);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-dark {
+  background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Badge styles */
+.badge-verdeva {
+  background: rgba(139, 195, 74, 0.15);
+  color: var(--verdeva-dark);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 6px 16px;
+  border-radius: 50px;
+  border: 1px solid rgba(76, 175, 80, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Keyframe animations */
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(3deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.4); }
+  70% { box-shadow: 0 0 0 20px rgba(76, 175, 80, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(76, 175, 80, 0); }
+}
+
+@keyframes rotateLeaf {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 6s ease-in-out 2s infinite;
+}
+
+.pulse-glow {
+  animation: pulseGlow 2s infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #E8F5E9;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--verdeva-secondary);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--verdeva-dark);
+}

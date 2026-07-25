@@ -1,0 +1,58 @@
+/* Recipes Page Styles */
+.recipes-hero-banner {
+  padding-top: 130px;
+  padding-bottom: 50px;
+  background: linear-gradient(135deg, #F9FFF6 0%, #E8F5E9 100%);
+  text-align: center;
+}
+
+.recipe-card {
+  background: #ffffff;
+  border-radius: var(--verdeva-radius-md);
+  overflow: hidden;
+  box-shadow: var(--verdeva-shadow-sm);
+  border: 1px solid rgba(76, 175, 80, 0.2);
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.recipe-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--verdeva-shadow-lg);
+  border-color: var(--verdeva-secondary);
+}
+
+.recipe-img-box {
+  position: relative;
+  width: 100%;
+  padding-top: 65%;
+  overflow: hidden;
+}
+
+.recipe-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.recipe-card:hover .recipe-img {
+  transform: scale(1.08);
+}
+
+.recipe-meta-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(27, 94, 32, 0.9);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 50px;
+}

@@ -1,0 +1,37 @@
+/* Product Details Styles */
+.product-details-hero {
+  padding-top: 130px;
+  padding-bottom: 60px;
+  background: #ffffff;
+}
+
+.details-main-img {
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+  border-radius: var(--verdeva-radius-md);
+  box-shadow: var(--verdeva-shadow-md);
+  border: 1px solid rgba(76, 175, 80, 0.2);
+}
+
+.details-thumbnail {
+  width: 70px;
+  height: 70px;
+  border-radius: 12px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.details-thumbnail.active {
+  border-color: var(--verdeva-primary);
+  transform: scale(1.05);
+}
+
+.nutrition-table {
+  background: var(--verdeva-bg-light);
+  border-radius: var(--verdeva-radius-sm);
+  overflow: hidden;
+  border: 1px solid rgba(76, 175, 80, 0.2);
+}
