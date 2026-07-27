@@ -46,3 +46,16 @@
 .btn-scroll-top {
   background: linear-gradient(135deg, #43A047 0%, #1B5E20 100%);
 }
+
+@media (max-width: 576px) {
+  .floating-buttons-container {
+    bottom: 16px;
+    right: 16px;
+    gap: 8px;
+  }
+  .floating-btn {
+    width: 42px;
+    height: 42px;
+    font-size: 1.2rem;
+  }
+}

@@ -140,3 +140,19 @@
   font-size: 0.9rem;
   justify-content: center;
 }
+
+@media (max-width: 576px) {
+  .product-content {
+    padding: 14px;
+  }
+  .product-title {
+    font-size: 0.95rem;
+  }
+  .product-current-price {
+    font-size: 1.15rem;
+  }
+  .product-card-btn {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+}

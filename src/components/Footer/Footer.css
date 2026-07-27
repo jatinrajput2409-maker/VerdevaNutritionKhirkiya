@@ -95,3 +95,24 @@
   color: #A5D6A7;
   font-size: 0.88rem;
 }
+
+@media (max-width: 768px) {
+  .verdeva-footer {
+    padding-top: 50px;
+    padding-bottom: 20px;
+  }
+  .footer-brand-title {
+    font-size: 1.4rem;
+  }
+  .footer-heading {
+    font-size: 1.05rem;
+    margin-bottom: 16px;
+  }
+  .footer-divider {
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+  .footer-bottom-text {
+    font-size: 0.78rem;
+  }
+}

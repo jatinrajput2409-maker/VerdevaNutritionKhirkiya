@@ -1,6 +1,14 @@
 .product-slider-wrapper {
   position: relative;
-  padding: 10px 0;
+  padding: 10px 0 20px 0;
+}
+
+/* Add bottom padding to Swiper container so pagination dots have clearance */
+.product-slider-wrapper .swiper {
+  padding-bottom: 50px !important;
+  padding-top: 10px;
+  padding-left: 6px;
+  padding-right: 6px;
 }
 
 .product-slider-wrapper .swiper-button-next,
@@ -13,6 +21,7 @@
   box-shadow: var(--verdeva-shadow-md);
   border: 1px solid rgba(76, 175, 80, 0.3);
   transition: all 0.3s ease;
+  top: 45%;
 }
 
 .product-slider-wrapper .swiper-button-next::after,
@@ -28,8 +37,22 @@
   border-color: var(--verdeva-primary);
 }
 
+/* Pagination Dots Positioned Below Product Cards */
+.product-slider-wrapper .swiper-pagination {
+  bottom: 6px !important;
+}
+
+.product-slider-wrapper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #cbd5e1;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
 .product-slider-wrapper .swiper-pagination-bullet-active {
-  background: var(--verdeva-primary);
-  width: 24px;
+  background: var(--verdeva-primary, #4CAF50);
+  width: 26px;
   border-radius: 10px;
+  opacity: 1;
 }

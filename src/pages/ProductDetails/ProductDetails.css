@@ -35,3 +35,17 @@
   overflow: hidden;
   border: 1px solid rgba(76, 175, 80, 0.2);
 }
+
+@media (max-width: 768px) {
+  .product-details-hero {
+    padding-top: 100px;
+    padding-bottom: 30px;
+  }
+  .details-main-img {
+    max-height: 320px;
+  }
+  .details-thumbnail {
+    width: 55px;
+    height: 55px;
+  }
+}

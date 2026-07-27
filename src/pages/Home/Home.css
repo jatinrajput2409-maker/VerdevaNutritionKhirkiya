@@ -232,3 +232,44 @@
     display: none;
   }
 }
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding-top: 110px;
+    padding-bottom: 40px;
+    min-height: auto;
+    text-align: center;
+  }
+  .hero-heading {
+    font-size: 2rem !important;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+  .hero-subheading {
+    font-size: 0.95rem;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 24px;
+  }
+  .hero-main-img {
+    max-width: 100%;
+    transform: rotate(0deg);
+    margin-top: 20px;
+  }
+  .stat-number {
+    font-size: 2rem !important;
+  }
+  .stat-label {
+    font-size: 0.8rem;
+  }
+  .ingredient-img {
+    width: 65px;
+    height: 65px;
+  }
+  .ingredient-card {
+    padding: 15px 8px;
+  }
+  .timeline-card, .infographic-card, .benefit-grid-card {
+    padding: 18px 12px;
+  }
+}

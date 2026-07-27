@@ -5,15 +5,13 @@
   right: 0;
   z-index: 1050;
   padding: 16px 0;
-  transition: all 0.4s ease;
+  transition: all 0.3s ease;
   background: transparent;
 }
 
 .verdeva-navbar.scrolled {
   padding: 10px 0;
   background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   box-shadow: 0 4px 20px rgba(27, 94, 32, 0.1);
   border-bottom: 1px solid rgba(76, 175, 80, 0.2);
 }
@@ -36,7 +34,6 @@
 .brand-leaf-icon {
   font-size: 1.8rem;
   color: var(--verdeva-secondary);
-  animation: float 4s ease-in-out infinite;
 }
 
 .nav-link-item {
@@ -46,31 +43,13 @@
   font-size: 0.95rem;
   color: #2D3748 !important;
   padding: 8px 14px !important;
-  transition: all 0.3s ease;
+  transition: all 0.2s ease;
 }
 
 .nav-link-item:hover,
 .nav-link-item.active {
   color: var(--verdeva-primary) !important;
   font-weight: 600;
-}
-
-.nav-link-item::after {
-  content: '';
-  position: absolute;
-  bottom: 2px;
-  left: 14px;
-  right: 14px;
-  height: 3px;
-  background: var(--verdeva-gradient-accent);
-  border-radius: 4px;
-  transform: scaleX(0);
-  transition: transform 0.3s ease;
-}
-
-.nav-link-item:hover::after,
-.nav-link-item.active::after {
-  transform: scaleX(1);
 }
 
 .navbar-action-btn {
@@ -81,13 +60,110 @@
 .mobile-toggler {
   border: none;
   background: transparent;
-  font-size: 1.8rem;
+  font-size: 1.9rem;
   color: var(--verdeva-dark);
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+/* Dark Semi-Transparent Backdrop */
+.mobile-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9998;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Right Side Slide-In Panel (Not Full Screen Width) */
+.mobile-sidebar-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: auto;
+  width: 290px;
+  max-width: 82vw;
+  height: 100vh;
+  z-index: 9999;
+  background: linear-gradient(160deg, rgba(27, 94, 32, 0.97) 0%, rgba(15, 50, 18, 0.98) 100%);
+  box-shadow: -8px 0 30px rgba(0, 0, 0, 0.35);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  will-change: transform;
+}
+
+.mobile-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.mobile-drawer-close-btn {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mobile-drawer-close-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.mobile-drawer-body {
+  width: 100%;
+}
+
+.mobile-nav-link {
+  color: rgba(255, 255, 255, 0.88);
+  font-family: var(--verdeva-font-heading);
+  font-weight: 600;
+  font-size: 1.05rem;
+  padding: 10px 16px;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  text-align: left;
+  width: 100%;
+  display: block;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link.active {
+  color: #ffffff !important;
+  background: rgba(76, 175, 80, 0.4);
+  border-left: 4px solid #8BC34A;
+  padding-left: 20px;
+}
+
+.border-white-15 {
+  border-color: rgba(255, 255, 255, 0.15) !important;
 }
 
 @media (max-width: 991.98px) {
-  .nav-link-item::after {
-    display: none;
+  .verdeva-navbar {
+    padding: 10px 0;
+    background: rgba(255, 255, 255, 0.98) !important;
+    box-shadow: 0 4px 15px rgba(27, 94, 32, 0.08);
+  }
+  .navbar-brand-logo {
+    font-size: 1.3rem;
   }
 }

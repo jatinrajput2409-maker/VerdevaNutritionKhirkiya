@@ -5,7 +5,7 @@
   "type": "module",
   "homepage": "https://jatinrajput2409-maker.github.io/VerdevaNutritionKhirkiya",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",

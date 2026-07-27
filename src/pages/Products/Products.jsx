@@ -153,14 +153,13 @@ const Products = () => {
 
           {/* Pagination Controls */}
           {totalPages > 1 && (
-            <div className="d-flex justify-content-center gap-2 mt-5">
+            <div className="d-flex justify-content-center align-items-center gap-2 mt-5">
               {[...Array(totalPages)].map((_, idx) => {
                 const pageNum = idx + 1;
                 return (
                   <button
                     key={pageNum}
-                    className={`btn ${currentPage === pageNum ? 'btn-verdeva-primary' : 'btn-outline-success'} rounded-circle width-40 height-40 p-0`}
-                    style={{ width: '40px', height: '40px' }}
+                    className={`pagination-num-btn ${currentPage === pageNum ? 'active' : ''}`}
                     onClick={() => {
                       setCurrentPage(pageNum);
                       window.scrollTo({ top: 300, behavior: 'smooth' });
