@@ -127,7 +127,7 @@ const ProductDetails = () => {
               {/* Marketing Action Buttons */}
               <div className="d-flex flex-wrap gap-3 mb-4">
                 <a
-                  href={`https://wa.me/9118008897338?text=Hi%20Verdeva!%20I%20want%20more%20information%20about%20${encodeURIComponent(product.title)}`}
+                  href={`https://wa.me/919926607605?text=Hi%20Verdeva!%20I%20want%20more%20information%20about%20${encodeURIComponent(product.title)}`}
                   target="_blank"
                   rel="noreferrer"
                   className="btn btn-verdeva-primary btn-lg px-4 flex-grow-1"

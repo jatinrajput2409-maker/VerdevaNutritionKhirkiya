@@ -51,10 +51,10 @@ const Contact = () => {
                 <div className="contact-card" data-aos="fade-right" data-aos-delay="100">
                   <div className="d-flex gap-3 align-items-center mb-2 text-success fs-3">
                     <BiPhoneCall />
-                    <h4 className="h6 fw-bold mb-0 text-dark">Toll-Free Customer Support</h4>
+                    <h4 className="h6 fw-bold mb-0 text-dark">Customer & WhatsApp Support</h4>
                   </div>
-                  <p className="small text-muted mb-1">+91 1800-889-7338 (Toll Free)</p>
-                  <p className="small text-muted mb-0">+91 98765 43210 (WhatsApp Order Desk)</p>
+                  <p className="small text-muted mb-1">+91 99266 07605 (Direct Call & WhatsApp)</p>
+                  <p className="small text-muted mb-0">Mon - Sat: 9:00 AM to 7:00 PM IST</p>
                 </div>
 
                 <div className="contact-card" data-aos="fade-right" data-aos-delay="200">

@@ -36,7 +36,7 @@ const Footer = () => {
               </div>
               <div className="d-flex align-items-center gap-2">
                 <BiPhoneCall color="#8BC34A" size={18} />
-                <span>+91 1800-889-7338 (Toll Free)</span>
+                <span>+91 99266 07605 (Call & WhatsApp)</span>
               </div>
               <div className="d-flex align-items-center gap-2">
                 <BiEnvelope color="#8BC34A" size={18} />

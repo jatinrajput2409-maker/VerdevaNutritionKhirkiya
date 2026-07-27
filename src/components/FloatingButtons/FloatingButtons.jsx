@@ -26,7 +26,7 @@ const FloatingButtons = () => {
     <div className="floating-buttons-container">
       {/* WhatsApp Button */}
       <a
-        href="https://wa.me/9118008897338?text=Hi%20Verdeva%20Team!%20I%20have%20a%20query%20about%20your%20Sprouted%20Protein%20products."
+        href="https://wa.me/919926607605?text=Hi%20Verdeva%20Team!%20I%20have%20a%20query%20about%20your%20Sprouted%20Protein%20products."
         target="_blank"
         rel="noreferrer"
         className="floating-btn btn-whatsapp"
@@ -38,7 +38,7 @@ const FloatingButtons = () => {
 
       {/* Call Button */}
       <a
-        href="tel:18008897338"
+        href="tel:+919926607605"
         className="floating-btn btn-call"
         title="Call Verdeva Support"
         aria-label="Call Us"

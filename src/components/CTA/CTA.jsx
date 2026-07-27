@@ -20,7 +20,7 @@ const CTA = ({
               <Link to={buttonLink} className="btn btn-warning btn-lg rounded-pill fw-bold px-4 py-3 text-dark shadow">
                 <BiLeaf className="fs-4" /> {buttonText}
               </Link>
-              <a href="tel:18008897338" className="btn btn-outline-light btn-lg rounded-pill fw-bold px-4 py-3">
+              <a href="tel:+919926607605" className="btn btn-outline-light btn-lg rounded-pill fw-bold px-4 py-3">
                 <BiPhoneCall className="fs-4" /> Talk to Nutrition Expert
               </a>
             </div>
